@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://hanokoil.starhome-enc.com/sitemap.xml

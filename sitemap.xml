@@ -1,99 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://hanokoil.starhome-enc.com/</loc>
-    <lastmod>2026-10-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://hanokoil.starhome-enc.com/service/hanok-gate/</loc>
-    <lastmod>2026-10-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://hanokoil.starhome-enc.com/service/hanok-floor/</loc>
-    <lastmod>2026-10-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://hanokoil.starhome-enc.com/service/hanok-railing/</loc>
-    <lastmod>2026-10-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://hanokoil.starhome-enc.com/service/oilstain-process/</loc>
-    <lastmod>2026-10-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://hanokoil.starhome-enc.com/area/gapyeong/</loc>
-    <lastmod>2026-10-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://hanokoil.starhome-enc.com/area/yangpyeong/</loc>
-    <lastmod>2026-10-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://hanokoil.starhome-enc.com/cases/</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://hanokoil.starhome-enc.com/cases/gapyeong-seodae-floor/</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://hanokoil.starhome-enc.com/cases/gapyeong-seodae-toenmaru/</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://hanokoil.starhome-enc.com/cases/gapyeong-seodae-entrance/</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://hanokoil.starhome-enc.com/cases/gapyeong-sotdaemun/</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://hanokoil.starhome-enc.com/cases/gapyeong-small-room-floor/</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://hanokoil.starhome-enc.com/cases/yangpyeong-yongmunsan-toenmaru/</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://hanokoil.starhome-enc.com/cases/yangpyeong-yongmunsan-gate/</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://hanokoil.starhome-enc.com/cases/hanok-gate-toenmaru-sanding/</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+<url><loc>https://hanokoil.starhome-enc.com/</loc><lastmod>2026-12-09</lastmod></url>
+<url><loc>https://hanokoil.starhome-enc.com/cases/</loc><lastmod>2026-12-09</lastmod></url>
+<url><loc>https://hanokoil.starhome-enc.com/service/hanok-gate/</loc><lastmod>2026-12-09</lastmod></url>
+<url><loc>https://hanokoil.starhome-enc.com/service/hanok-floor/</loc><lastmod>2026-12-09</lastmod></url>
+<url><loc>https://hanokoil.starhome-enc.com/service/hanok-railing/</loc><lastmod>2026-12-09</lastmod></url>
+<url><loc>https://hanokoil.starhome-enc.com/service/oilstain-process/</loc><lastmod>2026-12-09</lastmod></url>
+<url><loc>https://hanokoil.starhome-enc.com/guide/recoat/</loc><lastmod>2026-12-09</lastmod></url>
+<url><loc>https://hanokoil.starhome-enc.com/guide/sanding-first/</loc><lastmod>2026-12-09</lastmod></url>
+<url><loc>https://hanokoil.starhome-enc.com/area/gapyeong/</loc><lastmod>2026-12-09</lastmod></url>
+<url><loc>https://hanokoil.starhome-enc.com/area/yangpyeong/</loc><lastmod>2026-12-09</lastmod></url>
+<url><loc>https://hanokoil.starhome-enc.com/cases/gapyeong-seodae-floor/</loc><lastmod>2026-12-09</lastmod></url>
+<url><loc>https://hanokoil.starhome-enc.com/cases/gapyeong-seodae-toenmaru/</loc><lastmod>2026-12-09</lastmod></url>
+<url><loc>https://hanokoil.starhome-enc.com/cases/gapyeong-seodae-entrance/</loc><lastmod>2026-12-09</lastmod></url>
+<url><loc>https://hanokoil.starhome-enc.com/cases/gapyeong-sotdaemun/</loc><lastmod>2026-12-09</lastmod></url>
+<url><loc>https://hanokoil.starhome-enc.com/cases/gapyeong-small-room-floor/</loc><lastmod>2026-12-09</lastmod></url>
+<url><loc>https://hanokoil.starhome-enc.com/cases/yangpyeong-yongmunsan-toenmaru/</loc><lastmod>2026-12-09</lastmod></url>
+<url><loc>https://hanokoil.starhome-enc.com/cases/yangpyeong-yongmunsan-gate/</loc><lastmod>2026-12-09</lastmod></url>
+<url><loc>https://hanokoil.starhome-enc.com/cases/hanok-gate-toenmaru-sanding/</loc><lastmod>2026-12-09</lastmod></url>
+<url><loc>https://hanokoil.starhome-enc.com/cases/yangpyeong-wood-gate/</loc><lastmod>2026-12-09</lastmod></url>
+<url><loc>https://hanokoil.starhome-enc.com/cases/yangpyeong-wood-window/</loc><lastmod>2026-12-09</lastmod></url>
 </urlset>
